@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Morsemotion Bildmarke">
+  <title>Morsemotion Bildmarke</title>
+  
+  <circle cx="50" cy="50" r="46" fill="#0d253f" />
+
+  
+  <path d="M 32 29 Q 39 25 46 29 M 54 29 Q 61 33 68 29" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" />
+
+  
+  <path d="M 21 43 Q 28 39 35 43 M 43 43 Q 50 47 57 43 M 65 43 Q 72 39 79 43" fill="none" stroke="#38bdf8" stroke-width="5.5" stroke-linecap="round" />
+
+  
+  <path d="M 32 57 Q 39 53 46 57 M 54 57 Q 61 61 68 57" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" />
+
+  
+  <path d="M 21 71 Q 28 67 35 71 M 43 71 Q 50 75 57 71 M 65 71 Q 72 67 79 71" fill="none" stroke="#38bdf8" stroke-width="5.5" stroke-linecap="round" />
+</svg>
