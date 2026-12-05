@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Shop | Morsemotion</title>
+        <link rel="icon" type="image/svg+xml" href="assets/bildmarke.svg">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <style>
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+            .bg-brand {
+                background-color: #0d253f;
+            }
+            .btn-brand {
+                background-color: #0d253f;
+                border-color: #0d253f;
+                color: #ffffff;
+            }
+            .btn-brand:hover,
+            .btn-brand:focus {
+                background-color: #163a5f;
+                border-color: #163a5f;
+                color: #ffffff;
+            }
+        </style>
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+
+        <a class="visually-hidden-focusable p-2 bg-light text-dark" href="#main-content">Zum Hauptinhalt springen</a>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-brand" aria-label="Hauptnavigation">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="assets/bildmarke.svg" alt="" width="32" height="32">
+                    <span>Morsemotion</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Navigation umschalten">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="shop.html">Shop</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">Über uns</a></li>
+                        <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main id="main-content" class="container my-5">
+            <div class="row">
+                <!-- Warenkorb – rechts im Desktop-Layout -->
+                <div class="col-md-5 order-md-last">
+                    <h1 class="d-flex justify-content-between mb-3">
+                        <span class="text-brand" style="color: #0d253f;">Warenkorb</span>
+                        <span class="badge bg-brand rounded-pill">1</span>
+                    </h1>
+                    <ul class="list-group mb-3">
+                        <li class="list-group-item d-flex justify-content-between lh-sm">
+                            <div>
+                                <p class="h6 my-0">Morsemotion Desktop</p>
+                                <small class="text-body-secondary">Einzellizenz (Version 1.0)</small>
+                            </div>
+                            <span class="text-body-secondary">7,77&nbsp;€</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Summe (EUR)</span>
+                            <strong>7,77&nbsp;€</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Rechnungsdaten – links im Desktop-Layout -->
+                <div class="col-md-7">
+                    <h2 class="mb-3">Rechnungsdaten</h2>
+
+                    <form id="checkout-form" onsubmit="event.preventDefault(); document.getElementById('order-confirmation').classList.remove('d-none');">
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label for="firstName" class="form-label">Vorname</label>
+                                <input type="text" class="form-control" id="firstName" autocomplete="given-name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="lastName" class="form-label">Nachname</label>
+                                <input type="text" class="form-control" id="lastName" autocomplete="family-name" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="email" class="form-label">E-Mail-Adresse (für den Lizenzschlüssel und Download-Zugang)</label>
+                                <input type="email" class="form-control" id="email" autocomplete="email" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="address" class="form-label">Straße und Hausnummer</label>
+                                <input type="text" class="form-control" id="address" autocomplete="street-address" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="zip" class="form-label">PLZ</label>
+                                <input type="text" class="form-control" id="zip" autocomplete="postal-code" required>
+                            </div>
+                            <div class="col-md-8">
+                                <label for="city" class="form-label">Ort</label>
+                                <input type="text" class="form-control" id="city" autocomplete="address-level2" required>
+                            </div>
+                        </div>
+
+                        <fieldset class="mb-4">
+                            <legend class="h4 mb-3">Zahlungsmethode</legend>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="paymentMethod" id="payCard" value="card" checked>
+                                <label class="form-check-label" for="payCard">Kredit- oder Debitkarte</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="paymentMethod" id="payEps" value="eps">
+                                <label class="form-check-label" for="payEps">EPS-Überweisung</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="paymentMethod" id="paySepa" value="sepa">
+                                <label class="form-check-label" for="paySepa">SEPA-Lastschrift</label>
+                            </div>
+                        </fieldset>
+
+                        <div class="mb-4">
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="acceptEula" required>
+                                <label class="form-check-label" for="acceptEula">
+                                    Ich akzeptiere den <a href="lizenz.html">Endbenutzer-Lizenzvertrag (EULA)</a>.
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="acceptPrivacy" required>
+                                <label class="form-check-label" for="acceptPrivacy">
+                                    Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> zur Kenntnis genommen.
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-brand btn-lg w-100">Zahlungspflichtig bestellen (7,77&nbsp;€)</button>
+                    </form>
+
+                    <div id="order-confirmation" class="alert alert-success mt-4 d-none" role="status">
+                        Vielen Dank für Ihre Bestellung!
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="bg-light py-4 mt-auto border-top">
+            <div class="container text-center">
+                <ul class="list-inline mb-2">
+                    <li class="list-inline-item"><a class="text-decoration-none text-dark" href="impressum.html">Impressum</a></li>
+                    <li class="list-inline-item"><a class="text-decoration-none text-dark" href="datenschutz.html">Datenschutzerklärung</a></li>
+                    <li class="list-inline-item"><a class="text-decoration-none text-dark" href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+                    <li class="list-inline-item"><a class="text-decoration-none text-dark" href="lizenz.html">Lizenz</a></li>
+                </ul>
+                <p class="text-body-secondary small mb-0">&copy; 2026 Morsemotion Software GmbH</p>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+</html>

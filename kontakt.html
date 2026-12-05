@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Kontakt | Morsemotion</title>
+        <link rel="icon" type="image/svg+xml" href="assets/bildmarke.svg">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <style>
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+            .bg-brand {
+                background-color: #0d253f;
+            }
+            .btn-brand {
+                background-color: #0d253f;
+                border-color: #0d253f;
+                color: #ffffff;
+            }
+            .btn-brand:hover,
+            .btn-brand:focus {
+                background-color: #163a5f;
+                border-color: #163a5f;
+                color: #ffffff;
+            }
+        </style>
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+
+        <a class="visually-hidden-focusable p-2 bg-light text-dark" href="#main-content">Zum Hauptinhalt springen</a>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-brand" aria-label="Hauptnavigation">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="assets/bildmarke.svg" alt="" width="32" height="32">
+                    <span>Morsemotion</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Navigation umschalten">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">Über uns</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main id="main-content" class="container my-5">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h1>Kontakt</h1>
+                    <p class="lead">Haben Sie Fragen zu Morsemotion Desktop, Ihrer Lizenz oder sonstige Anliegen?</p>
+                    <hr class="my-4">
+
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <h2 class="h4 mb-3">Direkter Kontakt</h2>
+                            <p>
+                                <strong>Morsemotion Software GmbH</strong><br>
+                                Mariahilfer Straße 12345<br>
+                                1140 Wien, Österreich
+                            </p>
+                            <p>
+                                E-Mail: <a href="mailto:office@morsemotion.com">office@morsemotion.com</a><br>
+                                Telefon: <a href="tel:+4312323830">+43 12323830</a>
+                            </p>
+                        </div>
+
+                        <div class="col-md-7">
+                            <h2 class="h4 mb-3">Kontaktformular</h2>
+                            <form onsubmit="event.preventDefault(); document.getElementById('contact-confirmation').classList.remove('d-none');">
+                                <div class="mb-3">
+                                    <label for="contactName" class="form-label">Name</label>
+                                    <input type="text" class="form-control" id="contactName" autocomplete="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="contactEmail" class="form-label">E-Mail-Adresse</label>
+                                    <input type="email" class="form-control" id="contactEmail" autocomplete="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="contactMessage" class="form-label">Nachricht</label>
+                                    <textarea class="form-control" id="contactMessage" rows="4" required></textarea>
+                                </div>
+
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input" id="privacy" required>
+                                    <label class="form-check-label" for="privacy">
+                                        Ich stimme der Verarbeitung meiner Daten zu. Weitere Informationen in der <a href="datenschutz.html">Datenschutzerklärung</a>.
+                                    </label>
+                                </div>
+
+                                <button type="submit" class="btn btn-brand">Nachricht senden</button>
+                            </form>
+
+                            <div id="contact-confirmation" class="alert alert-success mt-3 d-none" role="status">
+                                Vielen Dank für Ihre Nachricht!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="bg-light py-4 mt-auto border-top">
+            <div class="container text-center">
+                <ul class="list-inline mb-2">
+                    <li class="list-inline-item"><a class="text-decoration-none text-dark" href="impressum.html">Impressum</a></li>
+                    <li class="list-inline-item"><a class="text-decoration-none text-dark" href="datenschutz.html">Datenschutzerklärung</a></li>
+                    <li class="list-inline-item"><a class="text-decoration-none text-dark" href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+                    <li class="list-inline-item"><a class="text-decoration-none text-dark" href="lizenz.html">Lizenz</a></li>
+                </ul>
+                <p class="text-body-secondary small mb-0">&copy; 2026 Morsemotion Software GmbH</p>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+</html>
